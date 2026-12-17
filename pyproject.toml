@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hnsw-vector-database"
+version = "0.1.0"
+description = "HNSW approximate nearest-neighbour index built from scratch in pure Python (standard library only), with an exact brute-force baseline"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Akshaya Narayandas" }]
+keywords = ["hnsw", "vector-search", "nearest-neighbour", "ann", "embeddings"]
+dependencies = []
+
+[tool.setuptools]
+packages = ["hnsw_db"]
